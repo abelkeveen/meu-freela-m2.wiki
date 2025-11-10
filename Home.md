@@ -1,0 +1,6 @@
+Bem vindo à Wiki meu-freela-m2
+Este é um projeto de portfólio pessoal sugerido pelo Júlio de Lima durante a mentoria. Desenvolvi o software utilizando recursos de IA generativa e, a partir dele, elaborei o plano de testes e realizei a execução dos testes.
+
+O projeto surgiu com o objetivo de ajudar pessoas a organizar melhor o seu dinheiro, especialmente trabalhadores autônomos, como prestadores de serviços diários e freelancers. Esses profissionais, por não possuírem uma renda fixa mensal, muitas vezes enfrentam dificuldades em controlar seus ganhos, acompanhar pagamentos de clientes e planejar suas finanças de forma estruturada.
+
+Pensando nisso, o sistema foi desenvolvido para oferecer uma ferramenta prática e intuitiva, voltada para o registro e acompanhamento de serviços prestados. O usuário pode adicionar seus clientes, descrever os serviços realizados (jobs) e gerenciar os pagamentos recebidos e ausentes. Assim, é possível ter uma visão clara sobre quais clientes estão em dia e quais ainda possuem pendências financeiras.
